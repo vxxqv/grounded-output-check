@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded-output-check"
+version = "0.1.0"
+description = "Check AI-generated citations against the exact sources each answer received"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Vivaan Patni"}]
+keywords = ["ai-evaluation", "citations", "rag", "jsonl", "regression-testing"]
+
+[project.scripts]
+grounded-output-check = "grounded_output_check.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/vxxqv/grounded-output-check"
+Issues = "https://github.com/vxxqv/grounded-output-check/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
