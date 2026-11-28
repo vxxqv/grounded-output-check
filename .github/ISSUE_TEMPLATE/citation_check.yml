@@ -1,0 +1,25 @@
+name: Report a citation-checking problem
+description: Share a reproducible comparison or input issue.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic records. Report security problems [privately](https://github.com/vxxqv/grounded-output-check/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Tool version, Python version and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Source, case, answer records and command
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected outcome and actual outcome
+    validations:
+      required: true
